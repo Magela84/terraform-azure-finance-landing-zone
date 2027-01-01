@@ -141,9 +141,20 @@ Planned improvements include:
 **Storage:** Azure Storage Account
 **Monitoring:** Azure Monitor, Log Analytics, AMA, DCR
 
+## 📋 Cloud Infrastructure Engineering Work Orders
 
+To mirror enterprise Agile delivery, this landing zone architecture is tracked through structured infrastructure work orders covering foundation, zero-trust security, CI/CD hardening, governance, and disaster recovery. 
 
----
+👉 [View the Live Agile Project Board](https://github.com)
+
+| ID | Work Order | Core Focus & Deliverables | Status |
+| :--- | :--- | :--- | :--- |
+| WO-001 | Multi-Environment Azure Landing Zone** | Modular Terraform for Dev/Staging/Prod, locked remote state, RBAC, and Managed Identities. | ✅ Complete |
+| WO-002 | Zero-Trust Hub-and-Spoke Networking** | Azure Firewall, UDRs, NSGs, Private Endpoints, Private DNS Zones, and Azure Bastion. | ✅ Complete |
+| WO-003 | Hardened AKS & Container CI/CD** | GitHub Actions with OIDC, Trivy CVE vulnerability gates, and immutable SHA image digests. | ✅ Complete |
+| WO-004 | Cloud Governance & Azure Policy** | Mandatory resource tagging (`Environment`, `Owner`, `CostCenter`) and Key Vault encryption. | ✅ Complete |
+| WO-005 | Disaster Recovery & Business Continuity** | Geo-redundant Azure Backup, Azure Site Recovery (ASR) replication, and validated failover runbooks. | 🔄 In Progress |
+
 
 # Author
 
